@@ -1,4 +1,4 @@
-# @appneural/plugin-keywords
+# @appneural/cli-plugin-keywords
 
 plugin-keywords plugin for APPNEURAL CLI
 
